@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Anna Hawke — Books & Stories</title>
     <meta name="description" content="Official site of Author Name. Books, blog, events, and contact.">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
         href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap"
@@ -18,7 +18,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
         rel="stylesheet">
-    <link href="css/main.css" rel="stylesheet" />
+    <link href="../css/main.css" rel="stylesheet" />
 </head>
 
 <body>
@@ -29,25 +29,25 @@
                     <a href="#books" onclick="toggleDropdown(event)">Books ▾</a>
 
                     <div class="dropdown-menu">
-                        <a href="the-immortal-accords/index.html">The Immortal Accords</a>
-                        <a href="the-lost-sovereign/index.html">The Lost Sovereign</a>
-                        <a href="beyond-the-shadows/index.html">Beyond The Shadows</a>
-                        <a href="echoes-of-olympus/index.html">Echoes of Olympus</a>
+                        <a href="../the-immortal-accords/">The Immortal Accords</a>
+                        <a href="/">The Lost Sovereign</a>
+                        <a href="../beyond-the-shadows/">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/">Echoes of Olympus</a>
                     </div>
 
                 </div>
-                <a href="events/index.html">Events</a>
+                <a href="../events/">Events</a>
             </nav>
 
             <div class="brand" aria-label="Author name or logo">
-                <a href="index.html" class="brand-link">
-                    <img src="./img/logo-name.png" style="max-height:75px" />
+                <a href="../" class="brand-link">
+                    <img src="../img/logo-name.png" style="max-height:75px" />
                 </a>
             </div>
 
             <nav class="nav nav-left ml-15" aria-label="Primary right navigation">
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
             </nav>
 
             <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"
@@ -63,128 +63,115 @@
             hidden>
             <div class="mobile-menu-inner" role="document">
                 <header class="mobile-menu-header">
-                    <img src="./img/transparent-logo-no-text.png" style="max-height:100px" />
+                    <a href="../">
+                        <img src="../img/transparent-logo-no-text.png" style="max-height:100px" />
+                    </a>
                     <button class="mobile-close" aria-label="Close menu" onclick="closeMobileMenu()">✕</button>
                 </header>
 
                 <nav class="mobile-nav" aria-label="Mobile navigation">
                     <a href="#books" onclick="toggleMobileDropdown(event)">Books</a>
                     <div class="mobile-submenu" style="margin-left:10px">
-                        <a href="the-immortal-accords/index.html" style="display:block">The Immortal Accords</a>
-                        <a href="the-lost-sovereign/index.html" style="display:block">The Lost Sovereign</a>
-                        <a href="beyond-the-shadows/index.html" style="display:block">Beyond The Shadows</a>
-                        <a href="echoes-of-olympus/index.html" style="display:block">Echoes of Olympus</a>
+                        <a href="../the-immortal-accords/" style="display:block">The Immortal Accords</a>
+                        <a href="/" style="display:block">The Lost Sovereign</a>
+                        <a href="../beyond-the-shadows/" style="display:block">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/" style="display:block">Echoes of Olympus</a>
                     </div>
 
-                    <a href="events/index.html" onclick="closeMobileMenu()">Events</a>
-                    <a href="#about" onclick="closeMobileMenu()">About</a>
-                    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+                    <a href="../events/" onclick="closeMobileMenu()">Events</a>
+                    <a href="../index.html#about" onclick="closeMobileMenu()">About</a>
+                    <a href="../index.html#contact" onclick="closeMobileMenu()">Contact</a>
                 </nav>
             </div>
         </aside>
     </header>
 
     <main>
-        <!-- HERO SLIDER SECTION -->
-        <section class="hero-section" id="hero">
-            <div class="hero-slider" id="heroSlider">
-                <!-- Slide 1 -->
-                <!-- <div class="hero-slide" style="background-image: url('./img/books-header.png')"> -->
-                <div class="hero-slide" style="background-color:#424242">
-                    <div class="hero-overlay"></div>
-                    <div class="hero-content">
-                        <h1 class="hero-title">Immerse Yourself in Magic</h1>
-                        <p class="hero-subtitle">Discover enchanting worlds where immortals battle fate and love
-                            transcends time</p>
-                        <a href="#books" class="hero-btn">Explore Books</a>
-                    </div>
-                </div>
-
-                <!-- Slide 2 -->
-                <!-- <div class="hero-slide" style="background-image: url('./img/book-header.png')"> -->
-                <div class="hero-slide" style="background-color:#676767">
-                    <div class="hero-overlay"></div>
-                    <div class="hero-content">
-                        <h1 class="hero-title">Join the Journey</h1>
-                        <p class="hero-subtitle">Connect with Anna Hawke and stay updated on new releases and exclusive
-                            content</p>
-                        <a href="#contact" class="hero-btn">Subscribe Now</a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Navigation Controls -->
-            <button class="hero-arrow hero-prev" onclick="moveSlider(-1)" aria-label="Previous slide">&#10094;</button>
-            <button class="hero-arrow hero-next" onclick="moveSlider(1)" aria-label="Next slide">&#10095;</button>
-
-            <!-- Dots Navigation -->
-            <div class="hero-dots">
-                <button class="hero-dot active" onclick="goToSlide(0)" aria-label="Go to slide 1"></button>
-                <button class="hero-dot" onclick="goToSlide(1)" aria-label="Go to slide 2"></button>
-            </div>
-        </section>
-
-        <section class="book-series-section" id="book-series">
-            <div class="book-series-container">
-                <h2 class="book-series-title">Bookshelf</h2>
-                <p class="book-series-subtitle">In a world where Vampires, Elementals, Raeths, and Werewolves live under
-                    the veil of secrecy, discover the immortals who burn brightly and yearn to possess the mate that
-                    fate has promised them.</p>
-            </div>
-            <div class="book-series-cover-container">
-                <div class="book-series-cover-mb">
-                    <a href="https://www.amazon.com/dp/B0BXY9Y4CY" target="_blank">
-                        <img src="./img/series/1.jpg" class="centered-image" style="max-height:375px" />
-                    </a>
-                </div>
-                <div class="book-series-cover-mb">
-                    <a href="https://www.amazon.com/The-Lost-Sovereign/dp/B0DWNHPSFV" target="_blank">
-                        <img src="./img/series/2.jpg" class="centered-image" style="max-height:375px" />
-                    </a>
-                </div>
-                <div class="book-series-cover-mb">
-                    <a href="https://www.amazon.com/gp/product/B0FYH22JQY" target="_blank">
-                        <img src="./img/series/3.jpg" class="centered-image" style="max-height:375px" />
-                    </a>
-                </div>
-                <div class="book-series-cover-mb">
-                    <a href="https://www.amazon.com/Echoes-of-Olympus/dp/B0GFPWMWHV" target="_blank">
-                        <img src="./img/series/5.jpg" class="centered-image" style="max-height:375px" />
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-        <section class="about-section" id="about">
-            <div class="about-container">
-
-                <div class="about-image">
-                    <img src="img/about-me.jpg" alt="Author portrait">
-                </div>
-
-                <div class="about-text">
-                    <h2>About the Author</h2>
-                    <p>
-                        Anna Hawke is a paranormal romance novelist dedicated to bringing to life the voices inside her
-                        head.
-                        With a degree in Journalism and a vested interest in grammatical perfection, Anna’s written
-                        works contain sarcasm, spark,
-                        and sexy alpha males too handsome for their own good.
+        <div class="connect-series">
+            <div class="series-hero">
+                <div class="connect-container">
+                    <h2 class="series-hero-title">The Lost Sovereign</h2>
+                    <p class="series-subtitle color-off-white">
+                        Four hundred years have passed since the Sagani monarchs were murdered and their daughter vanished. With an escalating number of immortals becoming rogue or disappearing entirely, their secretive civilization is on the brink of collapse. A group of immortals, still loyal to the throne, must unite the dystopian society.
                     </p>
+                </div>
+            </div>
+        </div>
 
-                    <p style="margin-bottom:55px">
-                        When she isn’t busy wrangling her three young children, gorgeous husband, and an opinionated
-                        grey tabby,
-                        Anna enjoys reading romance novels, riding horses, and traveling to places where hiking boots
-                        are required.
-                        Writing, however, is her favorite pastime, and Anna loves nothing more than pouring herself a 24
-                        oz mug of tea,
-                        wrapping herself in a blanket, and giving her imaginary friends a voice.
-                    </p>
+        <section class="series-section" id="books">
+            <div class="series-container">
 
-                    <a href="https://www.amazon.com/stores/Anna-Hawke/author/B0BXFNK5PC?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=b38258ce-45c3-4eba-85a1-3134aa13e68b"
-                        target="_blank" class="about-btn">Explore My Books</a>
+                <!-- <h2 class="series-title">The Immortal Accords Series</h2>
+                <p class="series-subtitle">In a world where Vampires, Elementals, Raeths, and Werewolves live under the
+                    veil of secrecy, discover the immortals who burn brightly and yearn to possess the mate that fate
+                    has promised them.</p> -->
+
+                <div class="series-grid">
+
+                    <!-- Book 1 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0DWNJPDWP"
+                            target="_blank">
+                            <img src="../img/lost-sovereign/shattered.jpg" alt="Shattered">
+                        </a>
+                        <h3 class="text-center">Shattered</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0DWNJPDWP" target="_blank" class="series-btn">
+                            Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 2 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0FBSXSVBG"
+                            target="_blank">
+                            <img src="../img/lost-sovereign/suffered.jpg" alt="Suffered">
+                        </a>
+                        <h3 class="text-center">Suffered</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0FBSXSVBG" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 3 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0FR7N54HT"
+                            target="_blank">
+                            <img src="../img/lost-sovereign/scarred.jpg" alt="Scarred">
+                        </a>
+                        <h3 class="text-center">Scarred</h3>
+                        <p>A short description about the third book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0FR7N54HT" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                </div>
+
+                <div class="series-grid" style="margin-top:50px">
+
+                    <!-- Book 4 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0G6V561YK"
+                            target="_blank">
+                            <img src="../img/lost-sovereign/savaged.jpg" alt="Savaged">
+                        </a>
+                        <h3 class="text-center">Savaged</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0G6V561YK" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 5 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0GSXB4TKS"
+                            target="_blank">
+                            <img src="../img/lost-sovereign/stricken.jpg" alt="Stricken">
+                        </a>
+                        <h3 class="text-center">Stricken</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0GSXB4TKS" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 6 -->
+                    <div>
+                    </div>
+
                 </div>
 
             </div>
@@ -209,7 +196,7 @@
             <div class="footer-container">
 
                 <div class="footer-brand">
-                    <img src="./img/transparent-logo.png" style="max-height:150px" />
+                    <img src="../img/transparent-logo.png" style="max-height:150px" />
                     <p>Swoony Stories With Bite</p>
                 </div>
 
@@ -223,11 +210,11 @@
                 <!-- Social icons moved here -->
                 <div class="footer-social">
                     <a href="https://instagram.com/yourhandle" target="_blank">
-                        <img src="img/contact/facebook.png" style="height:32px" />
+                        <img src="../img/contact/facebook.png" style="height:32px" />
                     </a>
 
                     <a href="https://facebook.com/yourhandle" target="_blank">
-                        <img src="img/contact/instagram.png" style="height:32px" />
+                        <img src="../img/contact/instagram.png" style="height:32px" />
                     </a>
                 </div>
 
@@ -238,7 +225,7 @@
             </div>
         </footer>
     </main>
-    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="../js/content.js"></script>
     <script type="text/javascript">document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 
