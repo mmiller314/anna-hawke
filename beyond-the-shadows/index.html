@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anna Hawke — Books & Stories</title>
+    <meta name="description" content="Official site of Author Name. Books, blog, events, and contact.">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <link href="../css/main.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-grid" style="padding:18px 18px 6px 18px">
+            <nav class="nav nav-right mr-15" aria-label="Primary left navigation">
+                <div class="dropdown">
+                    <a href="#books" onclick="toggleDropdown(event)">Books ▾</a>
+
+                    <div class="dropdown-menu">
+                        <a href="../the-immortal-accords/index.html">The Immortal Accords</a>
+                        <a href="../the-lost-sovereign/index.html">The Lost Sovereign</a>
+                        <a href="index.html">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/index.html">Echoes of Olympus</a>
+                    </div>
+
+                </div>
+                <a href="../events/index.html">Events</a>
+            </nav>
+
+            <div class="brand" aria-label="Author name or logo">
+                <a href="../index.html" class="brand-link">
+                    <img src="../img/logo-name.png" style="max-height:75px" />
+                </a>
+            </div>
+
+            <nav class="nav nav-left ml-15" aria-label="Primary right navigation">
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"
+                onclick="openMobileMenu()">
+                ☰
+            </button>
+        </div>
+
+        <!-- Backdrop and mobile menu (full height, leaves a gap on the right) -->
+        <div id="menu-backdrop" class="menu-backdrop" hidden onclick="closeMobileMenu()" aria-hidden="true"></div>
+
+        <aside id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title"
+            hidden>
+            <div class="mobile-menu-inner" role="document">
+                <header class="mobile-menu-header">
+                    <a href="../index.html">
+                        <img src="../img/transparent-logo-no-text.png" style="max-height:100px" />
+                    </a>
+                    <button class="mobile-close" aria-label="Close menu" onclick="closeMobileMenu()">✕</button>
+                </header>
+
+                <nav class="mobile-nav" aria-label="Mobile navigation">
+                    <a href="#books" onclick="toggleMobileDropdown(event)">Books</a>
+                    <div class="mobile-submenu" style="margin-left:10px">
+                        <a href="../the-immortal-accords/index.html" style="display:block">The Immortal Accords</a>
+                        <a href="../the-lost-sovereign/index.html" style="display:block">The Lost Sovereign</a>
+                        <a href="/index.html" style="display:block">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/index.html" style="display:block">Echoes of Olympus</a>
+                    </div>
+
+                    <a href="../events/index.html" onclick="closeMobileMenu()">Events</a>
+                    <a href="../index.html#about" onclick="closeMobileMenu()">About</a>
+                    <a href="../index.html#contact" onclick="closeMobileMenu()">Contact</a>
+                </nav>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        <div class="connect-series">
+            <div class="series-hero">
+                <div class="connect-container">
+                    <h2 class="series-hero-title">Beyond the Shadows</h2>
+                    <p class="series-subtitle color-off-white">
+                        Four hundred years have passed since the Sagani monarchs were murdered and their daughter vanished. With an escalating number of immortals becoming rogue or disappearing entirely, their secretive civilization is on the brink of collapse. A group of immortals, still loyal to the throne, must unite the dystopian society.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <section class="series-section" id="books">
+            <div class="series-container">
+
+                <!-- <h2 class="series-title">The Immortal Accords Series</h2>
+                <p class="series-subtitle">In a world where Vampires, Elementals, Raeths, and Werewolves live under the
+                    veil of secrecy, discover the immortals who burn brightly and yearn to possess the mate that fate
+                    has promised them.</p> -->
+
+                <div class="series-grid">
+
+                    <!-- Book 1 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0FYH22JQY"
+                            target="_blank">
+                            <img src="../img/beyond-the-shadows/beyond-the-shadows.jpg" alt="Beyond The Shadows">
+                        </a>
+                        <h3 class="text-center">Beyond The Shadows</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0FYH22JQY" target="_blank" class="series-btn">
+                            Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 2 -->
+                    <div></div>
+                    
+                    <!-- Book 3 -->
+                    <div"></div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="connect-section" id="contact">
+            <div class="connect-container">
+
+                <h2 class="connect-title">Join my Newsletter</h2>
+                <p class="connect-subtitle">
+                    Get updates on new releases, events, and behind‑the‑scenes notes.
+                </p>
+
+                <div style="max-width:500px;margin:0 auto">
+                    <a href="https://hawkepublications.eo.page/4wqk5" target="_blank" class="series-btn">Click Here to
+                        Subscribe</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <img src="../img/transparent-logo.png" style="max-height:150px" />
+                    <p>Swoony Stories With Bite</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#books">Books</a>
+                    <a href="#events">Events</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <!-- Social icons moved here -->
+                <div class="footer-social">
+                    <a href="https://instagram.com/yourhandle" target="_blank">
+                        <img src="../img/contact/facebook.png" style="height:32px" />
+                    </a>
+
+                    <a href="https://facebook.com/yourhandle" target="_blank">
+                        <img src="../img/contact/instagram.png" style="height:32px" />
+                    </a>
+                </div>
+
+                <div class="footer-copy">
+                    © <span id="year"></span> Anna Hawke — All Rights Reserved
+                </div>
+
+            </div>
+        </footer>
+    </main>
+    <script type="text/javascript" src="../js/content.js"></script>
+    <script type="text/javascript">document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>

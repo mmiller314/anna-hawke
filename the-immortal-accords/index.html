@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anna Hawke — Books & Stories</title>
+    <meta name="description" content="Official site of Author Name. Books, blog, events, and contact.">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <link href="../css/main.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-grid" style="padding:18px 18px 6px 18px">
+            <nav class="nav nav-right mr-15" aria-label="Primary left navigation">
+                <div class="dropdown">
+                    <a href="#books" onclick="toggleDropdown(event)">Books ▾</a>
+
+                    <div class="dropdown-menu">
+                        <a href="index.html">The Immortal Accords</a>
+                        <a href="../the-lost-sovereign/index.html">The Lost Sovereign</a>
+                        <a href="../beyond-the-shadows/index.html">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/index.html">Echoes of Olympus</a>
+                    </div>
+
+                </div>
+                <a href="../events/index.html">Events</a>
+            </nav>
+
+            <div class="brand" aria-label="Author name or logo">
+                <a href="../index.html" class="brand-link">
+                    <img src="../img/logo-name.png" style="max-height:75px" />
+                </a>
+            </div>
+
+            <nav class="nav nav-left ml-15" aria-label="Primary right navigation">
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"
+                onclick="openMobileMenu()">
+                ☰
+            </button>
+        </div>
+
+        <!-- Backdrop and mobile menu (full height, leaves a gap on the right) -->
+        <div id="menu-backdrop" class="menu-backdrop" hidden onclick="closeMobileMenu()" aria-hidden="true"></div>
+
+        <aside id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title"
+            hidden>
+            <div class="mobile-menu-inner" role="document">
+                <header class="mobile-menu-header">
+                    <a href="../index.html">
+                        <img src="../img/transparent-logo-no-text.png" style="max-height:100px" />
+                    </a>
+                    <button class="mobile-close" aria-label="Close menu" onclick="closeMobileMenu()">✕</button>
+                </header>
+
+                <nav class="mobile-nav" aria-label="Mobile navigation">
+                    <a href="#books" onclick="toggleMobileDropdown(event)">Books</a>
+                    <div class="mobile-submenu" style="margin-left:10px">
+                        <a href="index.html" style="display:block">The Immortal Accords</a>
+                        <a href="../the-lost-sovereign/index.html" style="display:block">The Lost Sovereign</a>
+                        <a href="../beyond-the-shadows/index.html" style="display:block">Beyond The Shadows</a>
+                        <a href="../echoes-of-olympus/index.html" style="display:block">Echoes of Olympus</a>
+                    </div>
+
+                    <a href="../events/index.html" onclick="closeMobileMenu()">Events</a>
+                    <a href="../index.html#about" onclick="closeMobileMenu()">About</a>
+                    <a href="../index.html#contact" onclick="closeMobileMenu()">Contact</a>
+                </nav>
+            </div>
+        </aside>
+    </header>
+
+    <main>
+        <div class="connect-series">
+            <div class="series-hero">
+                <div class="connect-container">
+                    <h2 class="series-hero-title">The Immortal Accords</h2>
+                                <p class="series-subtitle color-off-white">In a world where Vampires, Elementals, Raeths, and Werewolves live under the
+                        veil of secrecy, discover the immortals who burn brightly and yearn to possess the mate that fate
+                        has promised them.</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="series-section" id="books">
+            <div class="series-container">
+
+                <!-- <h2 class="series-title">The Immortal Accords Series</h2>
+                <p class="series-subtitle">In a world where Vampires, Elementals, Raeths, and Werewolves live under the
+                    veil of secrecy, discover the immortals who burn brightly and yearn to possess the mate that fate
+                    has promised them.</p> -->
+
+                <div class="series-grid">
+
+                    <!-- Book 1 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0BX8BPV2M"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-1.jpg" alt="Beneath Fated Bonds">
+                        </a>
+                        <h3 class="text-center">Beneath Fated Bonds</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0BX8BPV2M" target="_blank" class="series-btn">
+                            Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 2 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0BZH12ZQ4"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-2.jpg" alt="Against Immortal Sins">
+                        </a>
+                        <h3 class="text-center">Against Immortal Sins</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0BZH12ZQ4" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 3 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0C6FPVT96"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-3.jpg" alt="Within Immortal Beasts">
+                        </a>
+                        <h3 class="text-center">Within Immortal Beasts</h3>
+                        <p>A short description about the third book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0C6FPVT96" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                </div>
+
+                <div class="series-grid" style="margin-top:50px">
+
+                    <!-- Book 4 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0C9YNPJGT"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-4.jpg" alt="From Tortured Fates">
+                        </a>
+                        <h3 class="text-center">From Tortured Fates</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0C9YNPJGT" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 5 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0CGZJSTRN"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-5.jpg" alt="Despite Mortal Sins">
+                        </a>
+                        <h3 class="text-center">Despite Mortal Sins</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0CGZJSTRN" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 6 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0CLK892HG"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-6.jpg" alt="Across Shadowed Paths">
+                        </a>
+                        <h3 class="text-center">Across Shadowed Paths</h3>
+                        <p>A short description about the third book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0CLK892HG" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                </div>
+
+                <div class="series-grid" style="margin-top:50px">
+                    <!-- Book 7 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0CPXNXLYX"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-7.jpg" alt="Upon Shattered Bonds">
+                        </a>
+                        <h3 class="text-center">Upon Shattered Bonds</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0CPXNXLYX" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 8 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0CVMVZLTY"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-8.jpg" alt="Below Fated Skies">
+                        </a>
+                        <h3 class="text-center">Below Fated Skies</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0CVMVZLTY" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 9 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0D2B1JFD6"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-9.jpg" alt="Under Crimson Blades">
+                        </a>
+                        <h3 class="text-center">Under Crimson Blades</h3>
+                        <p>A short description about the third book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0D2B1JFD6" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+                </div>
+
+                <div class="series-grid" style="margin-top:50px">
+                    <!-- Book 10 -->
+                    <div class="series-card">
+                        <a href="https://www.amazon.com/gp/product/B0D7NXGVZW"
+                            target="_blank">
+                            <img src="../img/immortal-accords/cover-10.jpg" alt="Above Cursed Winds">
+                        </a>
+                        <h3 class="text-center">Above Cursed Winds</h3>
+                        <p>A short description about the first book in the series.</p>
+                        <a href="https://www.amazon.com/gp/product/B0D7NXGVZW" target="_blank" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 11 -->
+                    <div class="series-card">
+                        <a href="#"><img src="../img/immortal-accords/cover-11.jpg" alt="Toward Immortal Ruin"></a>
+                        <h3 class="text-center">Toward Immortal Ruin</h3>
+                        <p>A short description about the second book in the series.</p>
+                        <a href="#" class="series-btn">Grab a Copy</a>
+                    </div>
+
+                    <!-- Book 12 -->
+                    <div class="series-card">
+                        <a href="#"><img src="../img/immortal-accords/cover-12.jpg" alt="Between Imminent Fates"></a>
+                        <h3 class="text-center">Between Imminent Fates</h3>
+                        <p>A short description about the third book in the series.</p>
+                        <a href="#" class="series-btn">Grab a Copy</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="connect-section" id="contact">
+            <div class="connect-container">
+
+                <h2 class="connect-title">Join my Newsletter</h2>
+                <p class="connect-subtitle">
+                    Get updates on new releases, events, and behind‑the‑scenes notes.
+                </p>
+
+                <div style="max-width:500px;margin:0 auto">
+                    <a href="https://hawkepublications.eo.page/4wqk5" target="_blank" class="series-btn">Click Here to
+                        Subscribe</a>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-container">
+
+                <div class="footer-brand">
+                    <img src="../img/transparent-logo.png" style="max-height:150px" />
+                    <p>Swoony Stories With Bite</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#books">Books</a>
+                    <a href="#events">Events</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <!-- Social icons moved here -->
+                <div class="footer-social">
+                    <a href="https://instagram.com/yourhandle" target="_blank">
+                        <img src="../img/contact/facebook.png" style="height:32px" />
+                    </a>
+
+                    <a href="https://facebook.com/yourhandle" target="_blank">
+                        <img src="../img/contact/instagram.png" style="height:32px" />
+                    </a>
+                </div>
+
+                <div class="footer-copy">
+                    © <span id="year"></span> Anna Hawke — All Rights Reserved
+                </div>
+
+            </div>
+        </footer>
+    </main>
+    <script type="text/javascript" src="../js/content.js"></script>
+    <script type="text/javascript">document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+
+</html>
