@@ -1347,6 +1347,14 @@ body {
   .brand-link {
     font-size: 1.45rem;
   }
+
+  .mobile-header-height {
+    height: 500px !important;
+  }
+
+  .mobile-text-padding {
+    padding: 0 20px !important;
+  }
 }
 
 .footer-social-btn {
